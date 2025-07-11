@@ -71,6 +71,7 @@ Obtiene el ID del mundo en el que está jugando el usuario.
 ### Gestión de Permisos
 
 #### `US.SetPerms(userId: number, worldId: string)`
+Para mayor seguridad y optimizacion es recomendable usar SetPermsBulkAsync()
 Otorga permisos a un usuario para acceder a un mundo específico.
 - Añade al usuario a la lista de permisos del mundo
 - Añade el mundo a la lista de mundos jugables del usuario
